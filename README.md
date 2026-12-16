@@ -5,7 +5,7 @@
 ![](https://github-trophies.vercel.app/?username=Mirai0xbit&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 </div>
                     
-
+<hr>
 ###About me
 
 ### Focus Areas: Malware development, Exploit development and offensive security research
