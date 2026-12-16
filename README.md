@@ -1,5 +1,7 @@
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=onedark)](https://github-profile-trophy.vercel.app/?username=ryo-ma&title=Stars)
+<div align="center">
+  <h2>🏆 GitHub Trophies</h2>  
+![](https://github-trophies.vercel.app/?username=dineshit27&theme=dark&no-frame=false&no-bg=true&margin-w=4)
                     
 
 ###About me
