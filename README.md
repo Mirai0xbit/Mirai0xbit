@@ -1,7 +1,8 @@
+<img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/main/Assets/illustration.png" min-width="300px" max-width="300px" width="350px" align="right">
 
 <div align="center">
   <h2>🏆 GitHub Trophies</h2>  
-![](https://github-trophies.vercel.app/?username=dineshit27&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+![](https://github-trophies.vercel.app/?username=Mirai0xbit&theme=dark&no-frame=false&no-bg=true&margin-w=4)
                     
 
 ###About me
