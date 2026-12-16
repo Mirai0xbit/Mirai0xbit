@@ -2,6 +2,7 @@
 
 <div align="center">
   <h2>🏆 GitHub Trophies</h2>  
+  
 ![trophy](https://github-trophies.vercel.app/?username=Mirai0xbit&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 </div>
                     
