@@ -10,7 +10,8 @@
 </div>
                     
 <hr>
-###About me
+
+<h3>About me</h3>
 
 ### Focus Areas: Malware development, Exploit development and offensive security research
 
