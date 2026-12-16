@@ -3,6 +3,7 @@
 <div align="center">
   <h2>🏆 GitHub Trophies</h2>  
 ![](https://github-trophies.vercel.app/?username=Mirai0xbit&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+</div>
                     
 
 ###About me
